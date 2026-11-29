@@ -4,7 +4,7 @@
 
 Instead of filling the library with many short interval clips, SmartCam records in the background and combines the selected moments automatically. You can mark highlights while they happen, recover recent moments after they happen with Total Recall, add music, or create a smooth 3× accelerated edit.
 
-[Download SmartCam or activate Pro](https://smartcam-pro.pages.dev/)
+[Download the signed APK](https://github.com/ShaBP/smartcam-rokid-apk/releases/download/v2.2.9/SmartCam-Freemium-v2.2.9.apk) · [Activate Pro](https://smartcam-pro.pages.dev/)
 
 ## SmartCam in action
 
@@ -24,11 +24,20 @@ Instead of filling the library with many short interval clips, SmartCam records 
 
 You can pause and resume a session before exporting. All finished videos are written to the glasses' media library under `Movies/Camera`.
 
+## Combine clips recorded by Rokid
+
+On Android 11 or later, open **Combine Interval Clips** and grant **All files access**. Select a session recorded with Rokid’s built-in Interval Recording. SmartCam joins the clips in order into one MP4 with fades between clips and shows export progress.
+
+Free combines at **1×** without added music. Pro adds **Chill** or **Upbeat** music and **3×** export at 30 fps. Accelerated exports mute the original audio.
+
+**Combine & Replace** removes the original clips after SmartCam verifies the saved MP4. Copy the originals first if you want to keep them.
+
 ## Free and Pro
 
 | Feature | Free | Pro |
 |---|:---:|:---:|
-| Constant recording | ✓ | ✓ |
+| Constant Recording (approximately 10 seconds saved per minute in Free) | ✓ | ✓ |
+| Combine a Rokid interval session at 1× without added music | ✓ | ✓ |
 | Five-second timed clips every minute | ✓ | ✓ |
 | **NOW** — capture an extra timed clip | ✓ | ✓ |
 | Pause, resume, stop and automatic joining | ✓ | ✓ |
@@ -39,7 +48,7 @@ You can pause and resume a session before exporting. All finished videos are wri
 | Chill or upbeat soundtrack | — | ✓ |
 | 3× accelerated export at 30 fps | — | ✓ |
 
-SmartCam trims the first second from every saved video to remove the camera's black fade-in, so gallery thumbnails begin with visible footage. Very short clips retain enough footage to remain playable.
+SmartCam trims the first second from videos recorded in SmartCam to remove the camera's black fade-in, so gallery thumbnails begin with visible footage. Very short clips retain enough footage to remain playable.
 
 ## Music and accelerated export
 
@@ -52,18 +61,18 @@ The soundtrack runs continuously across cuts and is fitted to the final video's 
 
 ## Download and install
 
-Download the APK from the SmartCam website linked above.
+Download the signed APK from the [v2.2.9 release](https://github.com/ShaBP/smartcam-rokid-apk/releases/tag/v2.2.9).
 
-- Version: **2.2.7**
-- Version code: **43**
+- Version: **2.2.9**
+- Version code: **45**
 - Android package: `com.shabp.rokid.intervalrecorder`
-- SHA-256: `9c402a4eda59a71b695bf77f49e3e0d32b417f7c2313598c8f7e1941e918ad57`
+- SHA-256: `6ea81475f08571cbba3de478fac41d8fabdcb9b49e10a65b15abc5043569731d`
 
-Enable developer/ADB access on the glasses, connect them to your computer, and run:
+You can install the APK wirelessly from **Toolbox** in the Hi Rokid app. For an ADB installation, enable developer access on the glasses, connect them to your computer, and run:
 
 ```sh
 adb devices
-adb install -r SmartCam-Freemium-v2.2.7.apk
+adb install -r SmartCam-Freemium-v2.2.9.apk
 ```
 
 Use `adb install -r` when updating an existing SmartCam installation. This APK uses the original SmartCam signing certificate, so an in-place update keeps the app's existing data. Grant camera and microphone permissions when prompted.
