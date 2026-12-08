@@ -4,7 +4,7 @@
 
 Instead of filling the library with many short interval clips, SmartCam records in the background and combines the selected moments automatically. You can mark highlights while they happen, recover recent moments after they happen with Total Recall, add music, create a smooth 3× accelerated edit, or export continuous SmartCam recordings as a centered 4:3 landscape crop with Pro.
 
-[Download the signed APK](https://github.com/ShaBP/smartcam-rokid-apk/releases/download/v2.2.11/SmartCam-Freemium-v2.2.11.apk) · [Activate Pro](https://smartcam-pro.pages.dev/)
+[Download the signed APK](https://github.com/ShaBP/smartcam-rokid-apk/releases/download/v2.2.12/SmartCam-Freemium-v2.2.12.apk) · [Activate Pro](https://smartcam-pro.pages.dev/)
 
 ## SmartCam in action
 
@@ -22,11 +22,11 @@ Instead of filling the library with many short interval clips, SmartCam records 
 4. **Choose what to save.** Save the timed edit, marked moments only, or use **Total Recall** to retain roughly the last three minutes in full together with earlier highlights.
 5. **Export one video.** SmartCam joins the selected clips into a single file, avoiding a gallery full of separate interval recordings.
 
-You can pause and resume a session before exporting. All finished videos are written to the glasses' media library under `Movies/Camera`.
+You can pause and resume a session before exporting. A successful save returns you to the main recording menu. Finished videos are written to the glasses' media library under `Movies/Camera`.
 
 ## Combine clips recorded by Rokid
 
-On Android 11 or later, open **Combine Interval Clips** and grant **All files access**. Select a session recorded with Rokid’s built-in Interval Recording. SmartCam joins the clips in order into one MP4 with fades between clips and shows export progress.
+On Android 11 or later, open **Combine Interval Clips** and grant **All files access**. Select a session recorded with Rokid’s built-in Interval Recording. SmartCam joins the clips in order into one MP4 and shows export progress. Plain compatible 1× joins use straight cuts and skip re-encoding. Exports that need video processing use the editing path.
 
 Free combines at **1×** without added music. Pro adds **Chill** or **Upbeat** music and **3×** export at 30 fps. Accelerated exports mute the original audio. The combined video keeps the native clips’ aspect ratio, set by the video format in Hi Rokid when recording. There’s no Portrait/Landscape selector for native interval clips.
 
@@ -41,6 +41,8 @@ Free combines at **1×** without added music. Pro adds **Chill** or **Upbeat** m
 | Five-second timed clips every minute | ✓ | ✓ |
 | **NOW** — capture an extra timed clip | ✓ | ✓ |
 | Pause, resume, stop and automatic joining | ✓ | ✓ |
+| Built-in Rokid EIS for SmartCam recordings (where supported) | ✓ | ✓ |
+| Fast save for plain compatible exports | ✓ | ✓ |
 | **MARK** — keep the action around a highlight | — | ✓ |
 | **Marked only** export | — | ✓ |
 | **Total Recall** — recover the recent past | — | ✓ |
@@ -49,7 +51,11 @@ Free combines at **1×** without added music. Pro adds **Chill** or **Upbeat** m
 | 3× accelerated export at 30 fps | — | ✓ |
 | Centered 4:3 landscape export for continuous SmartCam recordings | — | ✓ |
 
-SmartCam trims the first second from videos recorded in SmartCam to remove the camera's black fade-in, so gallery thumbnails begin with visible footage. Very short clips retain enough footage to remain playable.
+## Stabilization and fast save
+
+SmartCam requests the glasses’ built-in electronic image stabilization (EIS) for every in-app recording on supported devices. There’s no toggle or recording-screen label. SmartCam does not change the settings of recordings made with Rokid’s native camera.
+
+When saving without music, acceleration or a crop, SmartCam can save a whole clip directly or join compatible clips without re-encoding. This preserves the original video and audio. The fast path uses straight cuts and retains the original opening; exports that need processing still use the editor.
 
 ## Export in 4:3 landscape (Pro)
 
@@ -66,18 +72,18 @@ The soundtrack runs continuously across cuts and is fitted to the final video's 
 
 ## Download and install
 
-Download the signed APK from the [v2.2.11 release](https://github.com/ShaBP/smartcam-rokid-apk/releases/tag/v2.2.11).
+Download the signed APK from the [v2.2.12 release](https://github.com/ShaBP/smartcam-rokid-apk/releases/tag/v2.2.12).
 
-- Version: **2.2.11**
-- Version code: **47**
+- Version: **2.2.12**
+- Version code: **48**
 - Android package: `com.shabp.rokid.intervalrecorder`
-- SHA-256: `b179fb2f4d42d27b989b74bfd517904d6c885df9dcc71c77135b441307fc432d`
+- SHA-256: `c5bebb27eb372ab8a32d21d9554f5a5654ea64ea704f108d1edbaaace9e074d0`
 
 You can install the APK wirelessly from **Toolbox** in the Hi Rokid app. For an ADB installation, enable developer access on the glasses, connect them to your computer, and run:
 
 ```sh
 adb devices
-adb install -r SmartCam-Freemium-v2.2.11.apk
+adb install -r SmartCam-Freemium-v2.2.12.apk
 ```
 
 Use `adb install -r` when updating an existing SmartCam installation. This APK uses the original SmartCam signing certificate, so an in-place update keeps the app's existing data. Grant camera and microphone permissions when prompted.
